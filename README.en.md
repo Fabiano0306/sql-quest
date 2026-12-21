@@ -1,6 +1,6 @@
 # SQL Quest — learn SQL by playing
 
-🎮 **Play now:** https://muse.ai/s/jogo-sql-que-ensina-cxc6xhxrxozxbfn0/LqR09vK12PoJEEqrmxtE9FZh6yX4S_PTg6DfnlRHAf8
+🎮 **Play now:** https://sql-quest-fabiano.netlify.app
 
 A browser-based SQL game/course by Fabiano Costa. You join the fictional **TechCosta** store as an intern and work your way up to data scientist by solving missions with real SQL queries executed against a database in your browser.
 

@@ -1,6 +1,6 @@
 # SQL Quest — aprenda SQL jogando
 
-🎮 **Jogue agora:** https://muse.ai/s/jogo-sql-que-ensina-cxc6xhxrxozxbfn0/LqR09vK12PoJEEqrmxtE9FZh6yX4S_PTg6DfnlRHAf8
+🎮 **Jogue agora:** https://sql-quest-fabiano.netlify.app
 
 Jogo/curso de SQL 100% no navegador, criado por Fabiano Costa. Você entra como estagiário na loja fictícia **TechCosta** e sobe até cientista de dados resolvendo missões com consultas SQL de verdade, executadas num banco de dados no próprio navegador.
 
